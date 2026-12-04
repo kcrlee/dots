@@ -29,7 +29,7 @@ font-style = Medium
 font-style-bold = Bold
 font-style-italic = Medium Oblique
 font-style-bold-italic = Bold Oblique
-font-size = 18
+font-size = 14
 
 # bright works because of thicken
 font-thicken = true
